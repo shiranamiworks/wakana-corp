@@ -1,0 +1,499 @@
+@charset "UTF-8";
+/* 
+  css設定 @charsetが消されるsass仕様へのハック用コメントです。削除しないでください。新規作成時も必須！
+ */
+/*================================================================
+ top_style
+================================================================*/
+#top .main .mv {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: url("../images/top/mv-screen.png");
+  background-size: cover;
+  z-index: 1;
+}
+#top .main .mv .video-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+#top .main .mv video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: auto;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+#top .main .mv .bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #10394b;
+  opacity: .5;
+  z-index: 3;
+}
+#top .main .mv .lead {
+  position: absolute;
+  display: none;
+  bottom: 11%;
+  right: 5%;
+  width: 53.5625%;
+  max-width: 857px;
+  z-index: 3;
+}
+#top .main .mv .lead img {
+  width: 100%;
+}
+#top .main .mv .scroll-img {
+  position: absolute;
+  margin-left: -20px;
+  bottom: 1%;
+  left: 50%;
+  z-index: 3;
+  transition: bottom 0.35s;
+}
+#top .main .mv .scroll-img.hidden {
+  bottom: -123px;
+}
+#top .main .contents-wrap {
+  position: relative;
+  background: #fff;
+  margin-top: 100vh;
+  padding-top: 0.39rem;
+  z-index: 2;
+}
+#top .main .site-footer {
+  position: relative;
+  margin-top: 100vh;
+}
+#top .main .page-lead {
+  position: relative;
+  padding: 1.4rem 0 .8rem;
+  text-align: center;
+}
+#top .main .page-lead span {
+  position: relative;
+  display: inline-block;
+}
+#top .main .page-lead span:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  right: -2%;
+  width: 107%;
+  height: 104%;
+  transform: skew(65deg);
+  background: #fff;
+  transition: width 1.5s;
+}
+#top .main .page-lead span.opened:after {
+  width: 0;
+}
+#top .main .page-lead:after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 1px;
+  height: 0.98rem;
+  background: #4f4f4f;
+}
+#top .main .separate-wrap {
+  position: relative;
+  overflow: hidden;
+}
+#top .main .separate-wrap .separate-image {
+  position: relative;
+}
+#top .main .separate-wrap .separate-image:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #e7f6fb;
+  z-index: 2;
+  transition: width 0.8s;
+  -webkit-transition: width 0.8s;
+}
+#top .main .separate-wrap .separate-image.opened:after {
+  width: 0;
+}
+#top .main .separate-wrap .separate-image img {
+  width: 58.0625%;
+}
+#top .main .separate-wrap .separate-text {
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background: url(../images/top/bg1.png) no-repeat;
+  background-size: cover;
+  z-index: 3;
+}
+#top .main .separate-wrap .separate-text .inner {
+  box-sizing: border-box;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  text-align: center;
+  margin: 0 17%;
+}
+#top .main .separate-wrap .separate-text .text {
+  padding-bottom: 0.3rem;
+}
+#top .main .separate-wrap.wakanazin .separate-text {
+  width: 51%;
+}
+/*
+#top .main .separate-wrap.wakanazin .text img {
+  margin-right: -32%;
+}
+*/
+#top .main .wakanazin {
+  margin-bottom: 1.1rem;
+}
+#top .main .wakanazin .separate-text .inner {
+  margin: 0 20%;
+}
+#top .main .wakanazin .separate-text .inner .text{
+  position: relative;
+  padding-bottom: 110px
+}
+#top .main .wakanazin .separate-text .inner .text .text01-02{
+  position: absolute;
+  width: 80%;
+  max-width: 260px;
+  top:43%;
+  left: 37%;
+}
+#top .main .people {
+  position: relative;
+  margin-bottom: 1.66rem;
+  background: url(../images/sp/top/bg2.png);
+}
+#top .main .people > .bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+#top .main .people header {
+  position: relative;
+  text-align: center;
+  color: #1d2843;
+  z-index: 2;
+}
+#top .main .people header .title {
+  padding-bottom: 0.3rem;
+  font-size: 0.26rem;
+}
+#top .main .people header .text {
+  padding-bottom: 0.2rem;
+  font-size: 0.16rem;
+  line-height: 2.8;
+}
+#top .main .people .common-people-list {
+  background: none;
+  background: transparent;
+}
+#top .main .mission .separate-image img {
+  width: 59.0625%;
+}
+#top .main .mission .separate-text {
+  width: 50%;
+  background: url(../images/top/bg5.png) no-repeat;
+  background-size: cover;
+  height: 100.5%;
+}
+#top .main .mission .separate-text .inner {
+  margin: 0 17%;
+}
+#top .main .work {
+  margin-bottom: 0.83rem;
+}
+#top .main .work .separate-image {
+  text-align: right;
+}
+#top .main .work .separate-image:after {
+  left: auto;
+  right: 0;
+}
+#top .main .work .separate-image img {
+  width: 57.8125%;
+}
+#top .main .work .separate-text {
+  width: 50%;
+  height: 100.5%;
+  left: 0;
+  right: auto;
+  background: url(../images/top/bg6.png) no-repeat right;
+  background-size: cover;
+}
+#top .main .about {
+  position: relative;
+  padding-top: 2.35rem;
+}
+#top .main .about:before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 1px;
+  height: 1.5rem;
+  background: #4f4f4f;
+}
+#top .main .about .title {
+  padding-bottom: 0.2rem;
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.26rem;
+  letter-spacing: 0.3em;
+}
+#top .main .about .separate-wrap {
+  float: left;
+  width: 50%;
+}
+#top .main .company .separate-image img {
+  width: 66.625%;
+}
+#top .main .company .separate-text {
+  width: 53.125%;
+  background: url(../images/top/bg7.png) no-repeat;
+  background-size: cover;
+}
+#top .main .company .separate-text .inner {
+  margin: 0 4% 0 32.5%;
+  width: 62%;
+}
+#top .main .office .separate-image img {
+  width: 66.625%;
+}
+#top .main .office .separate-text {
+  width: 53.125%;
+  background: url(../images/top/bg7.png) no-repeat;
+  background-size: cover;
+}
+#top .main .office .separate-text .inner {
+  margin: 0 3% 0 33.5%;
+  width: 62%;
+}
+#top .main .recruit {
+  margin-top: 0.97rem;
+  padding: 0.7rem 0 0.76rem;
+  background: url(../images/top/recruit-bg.png);
+  background-size: cover;
+  text-align: center;
+}
+#top .main .recruit .link img{
+  max-width: 700px;
+}
+#top .main .recruit .btn {
+  display: inline-block;
+  margin-top: 30px;
+/*  margin-right: 50px;  */
+}
+#top .main .recruit .btn.more-link {
+  min-width: 380px;
+  height: 62px;
+}
+#top .main .recruit .btn.more-link rect{
+  stroke: #fff;
+}
+#top .main .recruit .btn.more-link svg{
+  width: 100%;
+  height: 62px;
+}
+#top .main .recruit .btn a{
+  color: #fff;
+  padding: 10px 30px;
+/*  border: 1px solid;*/
+  font-size: 20px;
+  min-width: 230px;
+  display: block;
+}
+
+#top .main .recruit .btn .none{
+  pointer-events: none
+}
+#top .main .recruit .more-link .none{
+  pointer-events: none
+}
+
+#top .main .recruit .btn.btn02 {
+  margin-right: auto;
+}
+@media screen and (max-width: 1000px) {
+  #top .main .about .more-link {
+    width: 124px;
+  }
+  #top .main .about .more-link:hover rect {
+    stroke-dashoffset: 99;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  #top .main .contents-wrap {
+    position: relative;
+    background: #fff;
+    margin-top: 0;
+    z-index: 2;
+    padding-top: 0;
+  }
+  #top .main .mv {
+    position: relative;
+    height: auto;
+    background: none;
+    background: transparent;
+  }
+  #top .main .mv img {
+    width: 100%;
+    height: auto;
+  }
+  #top .main .mv .slides {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+  #top .main .mv .slides li {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+  }
+  #top .main .mv .slides li:first-child {
+    display: block;
+  }
+  #top .main .page-lead {
+    margin: 0 auto;
+    padding: 0.77rem 0 0.84rem;
+  }
+  #top .main .page-lead:after {
+    display: none;
+  }
+  #top .main .separate-wrap {
+    margin: 0 auto;
+  }
+  #top .main .separate-wrap .separate-image img {
+    width: 100%;
+  }
+  #top .main .separate-wrap .separate-text {
+    position: static;
+    width: auto;
+    background: none;
+    background: transparent;
+  }
+  #top .main .separate-wrap .separate-text .inner {
+    position: static;
+    margin: 0;
+    transform: translateY(0);
+    transform: none;
+  }
+  #top .main .separate-wrap .separate-text .text {
+    padding: 0.27rem 0 0.25rem;
+  }
+  #top .main .separate-wrap.wakanazin {
+    padding-bottom: 1.31rem;
+  }
+  #top .main .wakanazin .separate-text .inner .text{
+    width: 65%;
+    margin: auto;
+  }
+  #top .main .wakanazin .separate-text .inner .text .text01-02{
+    top:48%;
+  }
+  #top .main .separate-wrap.wakanazin .separate-text {
+    width: auto;
+  }
+  #top .main .separate-wrap.wakanazin .text img {
+    margin: 0;
+  }
+  #top .main .people {
+    margin: 0;
+    margin-bottom: 2rem;
+  }
+  #top .main .people header .title {
+    padding-bottom: 0.56rem;
+    font-size: 0.3rem;
+  }
+  #top .main .people header .text {
+    padding-bottom: 0.39rem;
+    font-size: 0.18rem;
+  }
+  #top .main .mission {
+    padding-bottom: 1.4rem;
+  }
+  #top .main .work {
+    padding-bottom: 0.52rem;
+  }
+  #top .main .about {
+    padding-top: 1.92rem;
+  }
+  #top .main .about .title {
+    font-size: 0.3rem;
+  }
+  #top .main .about .more-link {
+    width: 80%;
+  }
+  #top .main .about .separate-wrap {
+    float: none;
+    width: auto;
+  }
+  #top .main .about .separate-text .inner {
+    width: auto;
+  }
+  #top .main .about .company {
+    padding-bottom: 1.25rem;
+  }
+  #top .main .about .office {
+    padding-bottom: 1.47rem;
+  }
+  #top .main .recruit {
+    margin-top: 0;
+    padding: 0;
+    background: none;
+    background: transparent;
+  }
+  #top .main .recruit .btn {
+    margin-right: auto;
+  }
+  #top .main .recruit .image {
+    display: block;
+    margin-bottom: 0.24rem;
+    width: 100%;
+  }
+  #top .main .recruit .text {
+    margin-bottom: 0.38rem;
+  }
+  #top .main .recruit .more-link {
+    margin-top: 10px;
+  }
+}
+
+/*# sourceMappingURL=top.css.map */
